@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MedLembra — Sistema de Apoio Farmacológico
 
 ## Estrutura do Projeto Organizada
@@ -25,9 +26,3 @@ MedLembra_Organizado/
 └── docs/
     └── medlembra_design_system.md
 ```
-
-## Como rodar no VS Code (Go Live)
-
-1. Extraia esta pasta no seu computador.
-2. Abra a pasta `MedLembra_Organizado` no **Visual Studio Code**.
-3. Clique no arquivo `index.html` e pressione **Go Live** no canto inferior direito do VS Code (extensão Live Server).
